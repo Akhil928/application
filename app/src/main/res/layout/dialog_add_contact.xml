@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog_rounded"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="+ Add New Contact"
+        android:textColor="@color/text_dark"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Name *"
+        android:textColor="@color/text_dark"
+        android:textSize="10sp"
+        android:layout_marginBottom="4dp"/>
+        
+    <EditText
+        android:id="@+id/et_contact_name"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_edittext"
+        android:hint="Dr. John Doe"
+        android:textColorHint="@color/text_gray"
+        android:textColor="@color/text_dark"
+        android:textSize="12sp"
+        android:paddingHorizontal="16dp"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="12dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Specialty / Role"
+        android:textColor="@color/text_dark"
+        android:textSize="10sp"
+        android:layout_marginBottom="4dp"/>
+        
+    <EditText
+        android:id="@+id/et_contact_specialty"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_edittext"
+        android:hint="Veterinarian, Animal Hospital, etc."
+        android:textColorHint="@color/text_gray"
+        android:textColor="@color/text_dark"
+        android:textSize="12sp"
+        android:paddingHorizontal="16dp"
+        android:inputType="textPersonName"
+        android:layout_marginBottom="12dp"/>
+        
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Phone Number *"
+        android:textColor="@color/text_dark"
+        android:textSize="10sp"
+        android:layout_marginBottom="4dp"/>
+        
+    <EditText
+        android:id="@+id/et_contact_phone"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_edittext"
+        android:hint="+91 98765 43210"
+        android:textColorHint="@color/text_gray"
+        android:textColor="@color/text_dark"
+        android:textSize="12sp"
+        android:paddingHorizontal="16dp"
+        android:inputType="phone"
+        android:layout_marginBottom="12dp"/>
+        
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Distance (Optional)"
+        android:textColor="@color/text_dark"
+        android:textSize="10sp"
+        android:layout_marginBottom="4dp"/>
+        
+    <EditText
+        android:id="@+id/et_contact_distance"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_edittext"
+        android:hint="5.0 km"
+        android:textColorHint="@color/text_gray"
+        android:textColor="@color/text_dark"
+        android:textSize="12sp"
+        android:paddingHorizontal="16dp"
+        android:inputType="text"
+        android:layout_marginBottom="24dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:gravity="center">
+        
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_cancel_contact"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_card_outline"
+            android:text="Cancel"
+            android:textAllCaps="false"
+            android:textColor="@color/text_dark"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginEnd="8dp"/>
+            
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_save_contact"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_btn_primary"
+            android:text="Add"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+</LinearLayout>

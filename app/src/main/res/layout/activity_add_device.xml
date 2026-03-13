@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    tools:context=".AddDeviceActivity">
+
+    <!-- Header -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/header_container"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/white"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:padding="12dp"
+            android:src="@drawable/ic_back_arrow"
+            app:tint="@color/text_dark"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginStart="8dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <TextView
+            android:id="@+id/tv_header_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Add IoT Device"
+            android:textColor="@color/text_dark"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/btn_back"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_marginStart="8dp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/header_container"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Device ID Area -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Device ID / Serial Number *"
+                android:textColor="#1C2433"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/et_device_id"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input_field"
+                android:hint="e.g., SC-A123456"
+                android:textSize="16sp"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="4dp" />
+                
+            <TextView
+                android:id="@+id/tv_err_device_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Device ID is required"
+                android:textColor="#FF4D4D"
+                android:textSize="12sp"
+                android:layout_marginBottom="20dp"
+                android:visibility="gone" />
+
+            <!-- Device Type AREA -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Device Type *"
+                android:textColor="#1C2433"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/et_device_type"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input_field"
+                android:textSize="16sp"
+                android:hint="e.g., Smart Collar"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="4dp" />
+                
+            <TextView
+                android:id="@+id/tv_err_device_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Device type is required"
+                android:textColor="#FF4D4D"
+                android:textSize="12sp"
+                android:layout_marginBottom="20dp"
+                android:visibility="gone" />
+                
+            <!-- Cattle ID AREA (NEW) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cattle ID *"
+                android:textColor="#1C2433"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/et_cattle_id"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input_field"
+                android:textSize="16sp"
+                android:hint="e.g., C-104"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="4dp" />
+                
+            <TextView
+                android:id="@+id/tv_err_cattle_id"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cattle ID is required"
+                android:textColor="#FF4D4D"
+                android:textSize="12sp"
+                android:layout_marginBottom="20dp"
+                android:visibility="gone" />
+
+            <!-- Cattle Name AREA (RENAMED FROM ASSIGN TO CATTLE) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cattle Name *"
+                android:textColor="#1C2433"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/et_cattle_name"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/bg_input_field"
+                android:textSize="16sp"
+                android:hint="e.g., Bella"
+                android:paddingHorizontal="16dp"
+                android:layout_marginBottom="4dp" />
+                
+            <TextView
+                android:id="@+id/tv_err_cattle_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cattle Name is required"
+                android:textColor="#FF4D4D"
+                android:textSize="12sp"
+                android:layout_marginBottom="32dp"
+                android:visibility="gone" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btn_add_device_submit"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:background="@drawable/bg_button_primary"
+                android:text="Add Device"
+                android:textColor="@color/white"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

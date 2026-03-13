@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CattleBiomarkers"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".LanguageActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".EmergencyContactsActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"/>
+            
+        <activity
+            android:name=".EnterOtpActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".ResetPasswordActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".ScanCattleActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".AnalysisProgressActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".AnalysisResultsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".BreedDetailsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".HealthStatusActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".DiseaseAnalysisActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+
+        <activity
+            android:name=".VaccinationScheduleActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".AddVaccinationActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".NotificationsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".IotDevicesActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".AddDeviceActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".HelpSupportActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".AddContactActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".LanguageSettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".NotificationSettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".OfflineSyncActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".ReportsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".AddCattleActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".AboutActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".HistoryActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <activity
+            android:name=".MyHerdActivity"
+            android:exported="false"
+            android:theme="@style/Theme.CattleBiomarkers.NoActionBar" />
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+    </application>
+
+</manifest>

@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Cattle Biomarkers</string>
+    <string name="subtitle_splash">Powered by Machine Learning</string>
+    <string name="footer_splash">Rural-Friendly Farming Solutions</string>
+    
+    <!-- Language -->
+    <string name="select_language">Select Your Language</string>
+    <string name="select_language_sub">भाषा चुनें | భాష ఎంచుకోండి</string>
+    <string name="english">English</string>
+    <string name="english_sub">English</string>
+    <string name="telugu">తెలుగు</string>
+    <string name="telugu_sub">Telugu</string>
+    <string name="hindi">हिंदी</string>
+    <string name="hindi_sub">Hindi</string>
+    <string name="continue_btn">Continue</string>
+
+    <!-- Login -->
+    <string name="welcome_back">Welcome Back, Farmer!</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="phone_hint">+91 98765 43210</string>
+    <string name="password">Password</string>
+    <string name="password_hint">Enter your password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="login">Login</string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+    <string name="register_link">Register</string>
+
+    <!-- Register -->
+    <string name="register_title">Register</string>
+    <string name="create_account_title">Create Your Account</string>
+    <string name="create_account_subtitle">Join thousands of farmers using smart cattle management</string>
+    <string name="full_name">Full Name</string>
+    <string name="full_name_hint">Enter your full name</string>
+    <string name="location">Location</string>
+    <string name="location_hint">Village, District, State</string>
+    <string name="create_password_hint">Create a strong password</string>
+    <string name="create_account_btn">Create Account</string>
+    <string name="terms_privacy">By registering, you agree to our Terms &amp; Privacy Policy</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_password_title">Reset Password</string>
+    <string name="forgot_password_subtitle">Enter your phone number to receive a verification code</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="back_to_login">Back to Login</string>
+</resources>

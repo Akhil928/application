@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="120dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- Blue -->
+    <path android:pathData="M 12 2 A 10 10 0 0 1 22 12" android:strokeColor="#4285F4" android:strokeWidth="6" android:fillColor="#00000000"/>
+    <!-- Purple -->
+    <path android:pathData="M 22 12 A 10 10 0 0 1 12 22" android:strokeColor="#9C27B0" android:strokeWidth="6" android:fillColor="#00000000"/>
+    <!-- Pink -->
+    <path android:pathData="M 12 22 A 10 10 0 0 1 2 12" android:strokeColor="#E91E63" android:strokeWidth="6" android:fillColor="#00000000"/>
+    <!-- Orange -->
+    <path android:pathData="M 2 12 A 10 10 0 0 1 12 2" android:strokeColor="#FF9800" android:strokeWidth="6" android:fillColor="#00000000"/>
+    
+    <!-- White Cutouts to make gaps -->
+    <path android:pathData="M 12 0 L 12 24" android:strokeColor="#FFFFFF" android:strokeWidth="2" android:fillColor="#00000000" />
+    <path android:pathData="M 0 12 L 24 12" android:strokeColor="#FFFFFF" android:strokeWidth="2" android:fillColor="#00000000" />
+    <path android:pathData="M 3.5 3.5 L 20.5 20.5" android:strokeColor="#FFFFFF" android:strokeWidth="2" android:fillColor="#00000000" />
+    <path android:pathData="M 3.5 20.5 L 20.5 3.5" android:strokeColor="#FFFFFF" android:strokeWidth="2" android:fillColor="#00000000" />
+</vector>
